@@ -5,11 +5,12 @@ import CategoryTiles from "@/components/category-tiles"
 import { HomeExtraSections } from "@/components/home-extra-sections"
 
 export default function LandingPage() {
+  // Convert icons to string names and handle them in the CategoryTiles component
   const productCategories = [
     {
       title: "Medical Devices",
       description: "Precision surgical instruments & diagnostic equipment",
-      icon: Stethoscope,
+      iconName: "Stethoscope",
       href: "/medical",
       image: "/medical-devices-surgical-instruments.png",
       color: "bg-blue-50 text-blue-600",
@@ -17,7 +18,7 @@ export default function LandingPage() {
     {
       title: "Plastics & Polymers",
       description: "High-grade industrial & medical plastic components",
-      icon: Package,
+      iconName: "Package",
       href: "/plastics",
       image: "/medical-plastic-components-tubes.png",
       color: "bg-green-50 text-green-600",
@@ -25,7 +26,7 @@ export default function LandingPage() {
     {
       title: "Rubber Products",
       description: "Premium rubber compounds & industrial seals",
-      icon: Wrench,
+      iconName: "Wrench",
       href: "/rubber",
       image: "/industrial-rubber-seals-gaskets.png",
       color: "bg-orange-50 text-orange-600",
@@ -33,7 +34,7 @@ export default function LandingPage() {
     {
       title: "Electronics & Components",
       description: "Advanced electronic components & assemblies",
-      icon: Zap,
+      iconName: "Zap",
       href: "/electronics",
       image: "/electronic-components-circuit-boards.png",
       color: "bg-purple-50 text-purple-600",
@@ -41,7 +42,7 @@ export default function LandingPage() {
     {
       title: "Chemical Products",
       description: "Industrial chemicals & pharmaceutical compounds",
-      icon: Beaker,
+      iconName: "Beaker",
       href: "/chemicals",
       image: "/chemical-laboratory-bottles-compounds.png",
       color: "bg-red-50 text-red-600",
